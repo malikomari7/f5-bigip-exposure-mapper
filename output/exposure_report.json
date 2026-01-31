@@ -1,0 +1,28 @@
+﻿[
+    {
+        "external_dest":  "203.0.113.10:443",
+        "vip_name":  "vip_web_https",
+        "pool_name":  "pool_web_https",
+        "internal_targets":  "10.10.10.21:8443; 10.10.10.22:8443",
+        "protocol":  "TCP",
+        "first_seen_utc":  "2026-01-28T14:01:12.0000000Z",
+        "confidence":  "high",
+        "evidence_ids":  "FW-10001,LB90001,LB90002,FW-10002,LB90001,LB90002",
+        "fw_device":  "PA-EDGE-01",
+        "fw_rule":  "INTERNET_TO_F5_VIP_HTTPS",
+        "hit_count":  2
+    },
+    {
+        "external_dest":  "203.0.113.20:8443",
+        "vip_name":  "vip_api_8443",
+        "pool_name":  "pool_api_8443",
+        "internal_targets":  "10.20.5.10:8443; 10.20.5.11:8443",
+        "protocol":  "TCP",
+        "first_seen_utc":  "2026-01-28T14:05:09.0000000Z",
+        "confidence":  "high",
+        "evidence_ids":  "FW-10003,LB90003",
+        "fw_device":  "PA-EDGE-01",
+        "fw_rule":  "INTERNET_TO_F5_VIP_API_8443",
+        "hit_count":  1
+    }
+]

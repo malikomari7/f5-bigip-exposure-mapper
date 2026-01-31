@@ -1,0 +1,3 @@
+"external_dest","vip_name","pool_name","internal_targets","protocol","first_seen_utc","confidence","evidence_ids","fw_device","fw_rule","hit_count"
+"203.0.113.10:443","vip_web_https","pool_web_https","10.10.10.21:8443; 10.10.10.22:8443","TCP","2026-01-28T14:01:12.0000000Z","high","FW-10001,LB90001,LB90002,FW-10002,LB90001,LB90002","PA-EDGE-01","INTERNET_TO_F5_VIP_HTTPS","2"
+"203.0.113.20:8443","vip_api_8443","pool_api_8443","10.20.5.10:8443; 10.20.5.11:8443","TCP","2026-01-28T14:05:09.0000000Z","high","FW-10003,LB90003","PA-EDGE-01","INTERNET_TO_F5_VIP_API_8443","1"
